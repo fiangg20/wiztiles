@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Wiz tiles</string>
+    <string name="tile_1">Wiz tile 1</string>
+    <string name="tile_2">Wiz tile 2</string>
+    <string name="tile_3">Wiz tile 3</string>
+    <string name="tile_4">Wiz tile 4</string>
+    <string name="tile_5">Wiz tile 5</string>
+    <string name="tile_6">Wiz tile 6</string>
+</resources>
